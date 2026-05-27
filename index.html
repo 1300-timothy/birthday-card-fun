@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday 💌</title>
+  <meta name="description" content="A magical, cinematic birthday letter just for you." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@500;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="sparkles"></div>
+  <div id="particles"></div>
+  <div id="hearts"></div>
+  <div id="balloons"></div>
+  <div id="confetti"></div>
+
+  <button id="music-btn" class="music-btn" title="Toggle music" aria-label="Toggle music">♪</button>
+
+  <main class="stage">
+    <h1 class="title">For You, On Your Special Day</h1>
+    <p class="subtitle">A little letter with a lot of love</p>
+
+    <div class="envelope-wrap">
+      <div class="envelope" id="envelope">
+        <div class="env-body"></div>
+        <div class="letter"></div>
+        <div class="env-flap"></div>
+        <div class="seal"></div>
+      </div>
+    </div>
+
+    <button id="open-btn" class="open-btn">Open Letter</button>
+  </main>
+
+  <div class="message-card" id="message-card" role="dialog" aria-live="polite">
+    <button class="close-btn" id="close-btn" aria-label="Close">×</button>
+    <h2>A Little Note For You</h2>
+    <p><span id="typed"></span><span class="cursor">&nbsp;</span></p>
+  </div>
+
+  <audio id="bg-music" loop preload="auto">
+    <source src="https://cdn.pixabay.com/download/audio/2022/10/25/audio_3f2858f0bd.mp3?filename=happy-birthday-piano-instrumental-12349.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
